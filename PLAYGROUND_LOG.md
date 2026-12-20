@@ -28,3 +28,4 @@ One line per experiment in this sandbox.
 - Entry 24: practice pull request
 - Entry 25: practice pull request
 - Entry 26: practice pull request
+- Entry 27: practice pull request
