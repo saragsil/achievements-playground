@@ -107,3 +107,4 @@ One line per experiment in this sandbox.
 - Entry 103: practice pull request
 - Entry 104: practice pull request
 - Entry 105: practice pull request
+- Entry 106: practice pull request
